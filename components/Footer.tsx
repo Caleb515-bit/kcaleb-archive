@@ -34,23 +34,29 @@ export default function Footer() {
 
         <div className="flex gap-4">
           <a
-            href="https://www.instagram.com/kcalebofficial?igsh=c3QwNjdyZTlnY282"
+            href="https://x.com"
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label="Kcaleb on Twitter"
-            className="text-bone/50 hover:text-gold"
+            className="text-bone/50 transition-colors hover:text-gold"
           >
             <Twitter size={18} />
           </a>
           <a
             href="https://www.instagram.com/kcalebofficial?igsh=c3QwNjdyZTlnY282"
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label="Kcaleb on Instagram"
-            className="text-bone/50 hover:text-gold"
+            className="text-bone/50 transition-colors hover:text-gold"
           >
             <Instagram size={18} />
           </a>
           <a
-            href="https://www.instagram.com/kcalebofficial?igsh=c3QwNjdyZTlnY282"
+            href="https://youtube.com"
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label="Kcaleb on YouTube"
-            className="text-bone/50 hover:text-gold"
+            className="text-bone/50 transition-colors hover:text-gold"
           >
             <Youtube size={18} />
           </a>
