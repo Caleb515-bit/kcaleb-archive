@@ -78,8 +78,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteUrl,
   },
-  verification: {
-    google: "google6db9f4def4f255ec",
+ verification: {
+    google: "aLF4dBmpEIyd1wDorPqzdnKaz2Mpny_BeAS7vP1wi20",
   },
 };
 
