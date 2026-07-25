@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { archiveArticles } from "@/lib/data";
 
-const siteUrl = "https://kcaleb-archive.example";
+const siteUrl = "https://kcaleb-archive.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = ["", "/archive", "/characters", "/gallery"].map(
