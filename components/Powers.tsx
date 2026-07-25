@@ -1,11 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Eye, Waves, Clock, BookOpen, Flame } from "lucide-react";
+import { Eye, Waves, Clock, BookOpen, Flame, LucideIcon } from "lucide-react";
 import { powers } from "@/lib/data";
 import Reveal from "./Reveal";
 
-const icons: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
+const icons: Record<string, LucideIcon> = {
   eye: Eye,
   waves: Waves,
   clock: Clock,
@@ -37,7 +37,7 @@ export default function Powers() {
                   className="group relative h-full border border-white/10 p-6 transition-colors hover:border-cyan/40"
                 >
                   <div className="flex h-12 w-12 items-center justify-center rounded-full border border-cyan/30 text-cyan transition-shadow duration-300 group-hover:shadow-glow-cyan">
-                    <Icon size={20} />
+                    {Icon && <Icon size={20} />}
                   </div>
                   <h3 className="mt-5 font-display text-lg text-bone">
                     {power.title}
